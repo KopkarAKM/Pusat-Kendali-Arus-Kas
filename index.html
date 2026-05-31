@@ -5,183 +5,133 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Executive Dashboard - Kopkar AKM</title>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
-                    "colors": {
-                        "primary-fixed-dim": "#c0c1ff",
-                        "on-secondary-fixed-variant": "#3c475a",
-                        "surface-variant": "#2d3449",
-                        "on-tertiary-fixed": "#002113",
-                        "background": "#0b1326",
-                        "primary": "#c0c1ff",
-                        "surface-dim": "#0b1326",
-                        "inverse-primary": "#494bd6",
-                        "surface-tint": "#c0c1ff",
-                        "tertiary-fixed": "#6ffbbe",
-                        "surface-container": "#171f33",
-                        "surface": "#0b1326",
-                        "on-primary-fixed": "#07006c",
-                        "on-surface": "#dae2fd",
-                        "on-surface-variant": "#c7c4d7",
-                        "on-tertiary-fixed-variant": "#005236",
-                        "on-secondary-container": "#aeb9d0",
-                        "surface-bright": "#31394d",
-                        "secondary": "#bcc7de",
-                        "on-primary": "#1000a9",
-                        "primary-container": "#8083ff",
-                        "on-primary-container": "#0d0096",
-                        "tertiary": "#4edea3",
-                        "secondary-fixed-dim": "#bcc7de",
-                        "secondary-container": "#3e495d",
-                        "surface-container-lowest": "#060e20",
-                        "on-secondary": "#263143",
-                        "surface-container-highest": "#2d3449",
-                        "inverse-on-surface": "#283044",
-                        "on-primary-fixed-variant": "#2f2ebe",
-                        "inverse-surface": "#dae2fd",
-                        "primary-fixed": "#e1e0ff",
-                        "tertiary-fixed-dim": "#4edea3",
-                        "on-error": "#690005",
-                        "error": "#ffb4ab",
-                        "outline-variant": "#464554",
-                        "tertiary-container": "#00885d",
-                        "on-tertiary-container": "#000703",
-                        "secondary-fixed": "#d8e3fb",
-                        "outline": "#908fa0",
-                        "surface-container-low": "#131b2e",
-                        "on-background": "#dae2fd",
-                        "on-tertiary": "#003824",
-                        "surface-container-high": "#222a3d",
-                        "error-container": "#93000a",
-                        "on-secondary-fixed": "#111c2d",
-                        "on-error-container": "#ffdad6",
-                        "success": "#4edea3",
-                        "success-container": "#00885d",
-                        "warning": "#ffd834",
-                        "warning-container": "#f59e0b"
+                    colors: {
+                        "bg-deep": "#0a192f",
+                        "bg-mid": "#112240",
+                        "bg-card": "#1d3557",
+                        "accent": "#f77f00",
+                        "accent-soft": "#fcbf49",
+                        "teal": "#2ec4b6",
+                        "teal-dim": "#1a9e93",
+                        "coral": "#e63946",
+                        "coral-soft": "#ff6b6b",
+                        "text-primary": "#e6f1ff",
+                        "text-secondary": "#8892b0",
+                        "text-muted": "#5a6a8a",
+                        "border-dim": "rgba(46, 196, 182, 0.15)",
+                        "border-accent": "rgba(247, 127, 0, 0.3)",
+                        "success": "#2ec4b6",
+                        "warning": "#fcbf49",
+                        "error": "#e63946"
                     },
-                    "fontFamily": {
-                        "body-md": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "label-sm": ["Inter"],
-                        "body-lg": ["Inter"],
-                        "display-lg-mobile": ["Inter"],
-                        "display-sm": ["Inter"],
-                        "label-md": ["Inter"],
-                        "display-lg": ["Inter"]
-                    },
-                    "fontSize": {
-                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
-                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
-                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
-                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
-                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
-                        "display-sm": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
-                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
-                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    fontFamily: {
+                        sans: ["DM Sans", "sans-serif"]
                     }
                 }
             }
         };
     </script>
     <style>
+        body { font-family: 'DM Sans', sans-serif; }
         .glass-card {
-            background: rgba(30, 41, 59, 0.7);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(17, 34, 64, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(46, 196, 182, 0.12);
         }
-        .critical-glow { box-shadow: 0px 4px 20px rgba(255, 180, 171, 0.15); }
-        .primary-glow { box-shadow: 0px 4px 20px rgba(192, 193, 255, 0.2); }
-        .warning-glow { box-shadow: 0px 4px 20px rgba(255, 216, 52, 0.15); }
-        .sparkline-gradient { background: linear-gradient(180deg, rgba(192, 193, 255, 0.2) 0%, rgba(192, 193, 255, 0) 100%); }
-        ::-webkit-scrollbar { width: 6px; height: 6px; }
-        ::-webkit-scrollbar-track { background: rgba(15, 23, 42, 1); }
-        ::-webkit-scrollbar-thumb { background: rgba(45, 52, 73, 1); border-radius: 4px; }
+        .glass-card:hover { border-color: rgba(46, 196, 182, 0.25); }
+        .card-glow { box-shadow: 0 4px 24px rgba(46, 196, 182, 0.08), 0 1px 3px rgba(0,0,0,0.3); }
+        .accent-glow { box-shadow: 0 4px 20px rgba(247, 127, 0, 0.2); }
+        .coral-glow { box-shadow: 0 4px 20px rgba(230, 57, 70, 0.15); }
+        ::-webkit-scrollbar { width: 5px; height: 5px; }
+        ::-webkit-scrollbar-track { background: #0a192f; }
+        ::-webkit-scrollbar-thumb { background: #1d3557; border-radius: 4px; }
         .skeleton { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
-        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
-        
-        .nav-item { transition: all 0.2s; cursor: pointer; }
-        .nav-item.active { background: rgba(128, 131, 255, 0.1); color: #c0c1ff; border-left: 4px solid #c0c1ff; }
-        .nav-item.inactive { color: #c7c4d7; border-left: 4px solid transparent; }
-        .nav-item.inactive:hover { color: #dae2fd; background: rgba(45, 52, 73, 0.5); }
-        .nav-item .icon-filled { font-variation-settings: 'FILL' 1; }
-        .nav-item .icon-outline { font-variation-settings: 'FILL' 0; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .4; } }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-up { animation: fadeUp 0.5s ease-out forwards; }
+        .nav-item { transition: all 0.2s; cursor: pointer; border-left: 3px solid transparent; }
+        .nav-item.active { background: rgba(46, 196, 182, 0.08); color: #2ec4b6; border-left-color: #2ec4b6; }
+        .nav-item.inactive { color: #8892b0; }
+        .nav-item.inactive:hover { color: #e6f1ff; background: rgba(29, 53, 87, 0.5); }
         .nav-item.active .material-symbols-outlined { font-variation-settings: 'FILL' 1; }
         .nav-item.inactive .material-symbols-outlined { font-variation-settings: 'FILL' 0; }
+        .gradient-mesh {
+            background: radial-gradient(ellipse at 80% 20%, rgba(46, 196, 182, 0.06) 0%, transparent 50%),
+                        radial-gradient(ellipse at 20% 80%, rgba(247, 127, 0, 0.04) 0%, transparent 50%);
+        }
     </style>
 </head>
-<body class="bg-background text-on-surface font-body-md min-h-screen flex selection:bg-primary-container selection:text-on-primary-container">
+<body class="bg-bg-deep text-text-primary min-h-screen flex selection:bg-teal/30 selection:text-white" style="background: linear-gradient(160deg, rgb(10, 25, 47), rgb(17, 34, 64));">
 
-<div id="mobile-backdrop" class="fixed inset-0 bg-background/80 z-40 hidden md:hidden" onclick="toggleMenu()"></div>
+<div id="mobile-backdrop" class="fixed inset-0 bg-bg-deep/85 z-40 hidden md:hidden" onclick="toggleMenu()"></div>
 
-<div class="md:hidden flex justify-between items-center h-16 px-6 bg-background/70 backdrop-blur-xl border-b border-outline-variant/20 fixed top-0 w-full z-50">
-    <div class="font-headline-md text-headline-md font-bold text-on-surface">Kopkar AKM</div>
+<div class="md:hidden flex justify-between items-center h-16 px-6 bg-bg-deep/80 backdrop-blur-xl border-b border-border-dim fixed top-0 w-full z-50">
+    <div class="font-bold text-xl text-text-primary">Kopkar AKM</div>
     <div class="flex gap-4">
-        <span class="material-symbols-outlined text-primary cursor-pointer" onclick="toggleMenu()">menu</span>
+        <span class="material-symbols-outlined text-teal cursor-pointer" onclick="toggleMenu()">menu</span>
     </div>
 </div>
 
-<nav id="sidebar" class="fixed left-0 top-0 w-[280px] h-full bg-surface-container border-r border-outline-variant/10 z-50 transform -translate-x-full md:translate-x-0 transition-transform duration-300 flex flex-col py-8 overflow-y-auto">
-    <div class="px-6 mb-12 flex items-center gap-3">
-        <div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center shrink-0">
-            <span class="material-symbols-outlined text-on-primary-container">business</span>
+<nav id="sidebar" class="fixed left-0 top-0 w-[260px] h-full bg-bg-mid/95 backdrop-blur-xl border-r border-border-dim z-50 transform -translate-x-full md:translate-x-0 transition-transform duration-300 flex flex-col py-8 overflow-y-auto">
+    <div class="px-6 mb-10 flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal to-teal-dim flex items-center justify-center shrink-0 shadow-lg">
+            <span class="material-symbols-outlined text-white text-xl">business</span>
         </div>
         <div>
-            <h1 class="font-headline-md text-headline-md font-bold text-on-surface leading-tight">Kopkar AKM</h1>
-            <p class="font-label-sm text-label-sm text-on-surface-variant">Executive Portal</p>
+            <h1 class="font-bold text-lg text-text-primary leading-tight">Kopkar AKM</h1>
+            <p class="text-xs text-text-secondary">Executive Portal</p>
         </div>
-        <span class="material-symbols-outlined text-on-surface-variant md:hidden ml-auto cursor-pointer" onclick="toggleMenu()">close</span>
+        <span class="material-symbols-outlined text-text-secondary md:hidden ml-auto cursor-pointer" onclick="toggleMenu()">close</span>
     </div>
-    <div class="flex-1 flex flex-col gap-2">
-        <div class="nav-item active flex items-center gap-3 px-4 py-3 scale-95" onclick="switchPage('summary')" id="nav-summary">
-            <span class="material-symbols-outlined">dashboard</span>
-            <span class="font-label-md text-label-md">Summary</span>
+    <div class="flex-1 flex flex-col gap-1 px-3">
+        <div class="nav-item active flex items-center gap-3 px-4 py-3 rounded-lg" onclick="switchPage('summary')" id="nav-summary">
+            <span class="material-symbols-outlined text-xl">dashboard</span>
+            <span class="text-sm font-medium">Summary</span>
         </div>
-        <div class="nav-item inactive flex items-center gap-3 px-4 py-3 scale-95" onclick="switchPage('transactions')" id="nav-transactions">
-            <span class="material-symbols-outlined">receipt_long</span>
-            <span class="font-label-md text-label-md">Transactions</span>
+        <div class="nav-item inactive flex items-center gap-3 px-4 py-3 rounded-lg" onclick="switchPage('transactions')" id="nav-transactions">
+            <span class="material-symbols-outlined text-xl">receipt_long</span>
+            <span class="text-sm font-medium">Transactions</span>
         </div>
-        <div class="nav-item inactive flex items-center gap-3 px-4 py-3 scale-95" onclick="switchPage('opname')" id="nav-opname">
-            <span class="material-symbols-outlined">account_balance_wallet</span>
-            <span class="font-label-md text-label-md">Opname</span>
+        <div class="nav-item inactive flex items-center gap-3 px-4 py-3 rounded-lg" onclick="switchPage('opname')" id="nav-opname">
+            <span class="material-symbols-outlined text-xl">account_balance_wallet</span>
+            <span class="text-sm font-medium">Opname</span>
         </div>
-        <div class="nav-item inactive flex items-center gap-3 px-4 py-3 scale-95" onclick="switchPage('analytics')" id="nav-analytics">
-            <span class="material-symbols-outlined">analytics</span>
-            <span class="font-label-md text-label-md">Analytics</span>
+        <div class="nav-item inactive flex items-center gap-3 px-4 py-3 rounded-lg" onclick="switchPage('analytics')" id="nav-analytics">
+            <span class="material-symbols-outlined text-xl">analytics</span>
+            <span class="text-sm font-medium">Analytics</span>
         </div>
     </div>
-    <div class="mt-auto flex flex-col gap-2 pt-6">
-        <div class="px-6 mt-4 pt-4 border-t border-outline-variant/20 flex items-center gap-3">
-            <div class="w-8 h-8 rounded-full border border-outline-variant/30 bg-secondary-container flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-on-surface text-sm">person</span>
+    <div class="mt-auto px-6 pt-6 border-t border-border-dim">
+        <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-accent to-accent-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-white text-sm">person</span>
             </div>
             <div class="flex flex-col min-w-0">
-                <span class="font-label-sm text-label-sm text-on-surface truncate">Admin Executive</span>
-                <span class="font-label-sm text-label-sm text-on-surface-variant text-[10px] truncate">admin@kopkar.com</span>
+                <span class="text-sm text-text-primary truncate">Admin Executive</span>
+                <span class="text-[10px] text-text-secondary truncate">admin@kopkar.com</span>
             </div>
         </div>
     </div>
 </nav>
 
-<main class="flex-1 md:ml-[280px] min-h-screen pt-20 md:pt-0 flex flex-col relative overflow-hidden">
-    <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] rounded-full bg-primary-container/5 blur-[120px] pointer-events-none"></div>
+<main class="flex-1 md:ml-[260px] min-h-screen pt-20 md:pt-0 flex flex-col relative overflow-hidden gradient-mesh">
     
-    <header class="hidden md:flex justify-between items-center h-16 px-6 bg-background/70 backdrop-blur-xl border-b border-outline-variant/20 sticky top-0 z-30">
-        <div class="font-headline-md text-headline-md font-bold text-on-surface">Pusat Kendali</div>
-        <div class="flex items-center gap-6">
-            <div class="relative group cursor-pointer focus-within:ring-2 focus-within:ring-primary/50 rounded-full">
-                <span class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-all">notifications</span>
-                <span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full ring-2 ring-background"></span>
+    <header class="hidden md:flex justify-between items-center h-16 px-8 bg-bg-deep/60 backdrop-blur-xl border-b border-border-dim sticky top-0 z-30">
+        <div class="font-bold text-xl text-text-primary">Pusat Kendali</div>
+        <div class="flex items-center gap-5">
+            <div class="relative cursor-pointer">
+                <span class="material-symbols-outlined text-text-secondary hover:text-teal transition-colors">notifications</span>
+                <span class="absolute top-0 right-0 w-2 h-2 bg-coral rounded-full ring-2 ring-bg-deep"></span>
             </div>
-            <div class="relative cursor-pointer focus-within:ring-2 focus-within:ring-primary/50 rounded-full">
-                <span class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-all">help</span>
-            </div>
+            <span class="material-symbols-outlined text-text-secondary hover:text-teal transition-colors cursor-pointer">help</span>
         </div>
     </header>
 
@@ -189,19 +139,19 @@
         
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
-                <h2 class="font-display-sm text-display-sm md:font-display-lg md:text-display-lg text-on-surface leading-tight" id="page-title">Ringkasan Eksekutif</h2>
-                <p class="font-body-md text-body-md text-on-surface-variant mt-1" id="page-subtitle">Visibilitas Kas & Transaksi Operasional</p>
+                <h2 class="text-2xl md:text-4xl font-bold text-text-primary leading-tight" id="page-title">Ringkasan Eksekutif</h2>
+                <p class="text-sm text-text-secondary mt-1" id="page-subtitle">Visibilitas Kas & Transaksi Operasional</p>
             </div>
             <div class="flex flex-wrap items-center gap-3">
                 <div class="relative flex-1 sm:flex-none">
-                    <select id="month-filter" class="w-full appearance-none bg-surface-container border border-outline-variant/30 rounded-lg py-2 pl-4 pr-10 font-label-md text-label-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary transition-colors cursor-pointer min-w-[160px] outline-none">
+                    <select id="month-filter" class="w-full appearance-none bg-bg-card border border-border-dim rounded-lg py-2.5 pl-4 pr-10 text-sm text-text-primary focus:border-teal focus:ring-1 focus:ring-teal transition-colors cursor-pointer min-w-[160px] outline-none">
                         <option value="all">Semua Data</option>
                         <option value="this_month" selected>Bulan Ini</option>
                         <option value="last_month">Bulan Lalu</option>
                     </select>
-                    <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+                    <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-secondary pointer-events-none text-lg">expand_more</span>
                 </div>
-                <button onclick="loadData()" class="flex items-center gap-2 bg-primary-container text-on-primary-container px-4 py-2 rounded-lg font-label-md text-label-md hover:brightness-110 active:scale-95 transition-all primary-glow">
+                <button onclick="loadData()" class="flex items-center gap-2 bg-gradient-to-r from-teal to-teal-dim text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:brightness-110 active:scale-95 transition-all accent-glow">
                     <span class="material-symbols-outlined text-[18px]" id="sync-icon">sync</span> Sync
                 </button>
             </div>
@@ -210,102 +160,102 @@
         <div id="view-summary" class="block">
             <div id="alert-banner" class="hidden"></div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-8">
-                <div class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4 relative overflow-hidden group">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 mb-8">
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-3 relative overflow-hidden fade-up" style="animation-delay:0.1s">
                     <div class="flex justify-between items-start">
-                        <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Total Pengeluaran</span>
-                        <div class="p-2 bg-surface-variant/50 rounded-lg text-on-surface-variant shrink-0">
-                            <span class="material-symbols-outlined text-[20px]">payments</span>
+                        <span class="text-xs text-text-secondary uppercase tracking-wider font-medium">Total Pengeluaran</span>
+                        <div class="p-2 bg-accent/10 rounded-lg text-accent shrink-0">
+                            <span class="material-symbols-outlined text-xl">payments</span>
                         </div>
                     </div>
-                    <div class="mt-2 md:mt-0">
-                        <div class="text-2xl md:text-3xl font-bold text-on-surface truncate" id="val-total-keluar"><span class="skeleton bg-surface-variant text-transparent rounded">Rp 0.000</span></div>
-                        <div class="flex items-center gap-1 mt-1 text-primary">
-                            <span class="font-label-sm text-label-sm">Akumulasi BDV & Kas Kecil</span>
+                    <div>
+                        <div class="text-2xl md:text-3xl font-bold text-text-primary truncate" id="val-total-keluar"><span class="skeleton bg-bg-card text-transparent rounded">Rp 0.000</span></div>
+                        <div class="flex items-center gap-1 mt-1.5 text-teal">
+                            <span class="text-xs">Akumulasi BDV & Kas Kecil</span>
                         </div>
                     </div>
-                    <div class="absolute bottom-0 left-0 w-full h-12 sparkline-gradient opacity-50"></div>
+                    <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-accent/60 to-transparent"></div>
                 </div>
 
-                <div class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4">
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-3 fade-up" style="animation-delay:0.2s">
                     <div class="flex justify-between items-start">
-                        <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Rasio Metode</span>
-                        <div class="p-2 bg-surface-variant/50 rounded-lg text-on-surface-variant shrink-0">
-                            <span class="material-symbols-outlined text-[20px]">sync_alt</span>
+                        <span class="text-xs text-text-secondary uppercase tracking-wider font-medium">Rasio Metode</span>
+                        <div class="p-2 bg-teal/10 rounded-lg text-teal shrink-0">
+                            <span class="material-symbols-outlined text-xl">sync_alt</span>
                         </div>
                     </div>
-                    <div class="mt-2 md:mt-0">
-                        <div class="text-2xl md:text-3xl font-bold text-on-surface flex items-end gap-2">
-                            <span id="val-ratio-transfer"><span class="skeleton bg-surface-variant text-transparent rounded">0%</span></span>
-                            <span class="text-sm font-bold text-on-surface-variant mb-1">Transfer</span>
+                    <div>
+                        <div class="text-2xl md:text-3xl font-bold text-text-primary flex items-end gap-2">
+                            <span id="val-ratio-transfer"><span class="skeleton bg-bg-card text-transparent rounded">0%</span></span>
+                            <span class="text-sm font-semibold text-text-secondary mb-1">Transfer</span>
                         </div>
-                        <div class="flex items-center gap-1 mt-1 text-primary">
-                            <span class="material-symbols-outlined text-[16px]">account_balance</span>
-                            <span class="font-label-sm text-label-sm" id="val-ratio-tunai">Tunai: 0%</span>
-                        </div>
-                    </div>
-                    <div class="w-full bg-surface-variant h-2 rounded-full mt-auto overflow-hidden">
-                        <div id="bar-ratio" class="bg-primary h-full rounded-full transition-all duration-500" style="width: 0%"></div>
-                    </div>
-                </div>
-
-                <div class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4">
-                    <div class="flex justify-between items-start">
-                        <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Saldo Fisik Terakhir</span>
-                        <div class="p-2 bg-surface-variant/50 rounded-lg text-on-surface-variant shrink-0">
-                            <span class="material-symbols-outlined text-[20px]">wallet</span>
+                        <div class="flex items-center gap-1 mt-1.5 text-teal">
+                            <span class="material-symbols-outlined text-[14px]">account_balance</span>
+                            <span class="text-xs" id="val-ratio-tunai">Tunai: 0%</span>
                         </div>
                     </div>
-                    <div class="mt-2 md:mt-0">
-                        <div class="text-2xl md:text-3xl font-bold text-on-surface truncate" id="val-saldo-fisik"><span class="skeleton bg-surface-variant text-transparent rounded">Rp 0</span></div>
-                        <div class="flex items-center gap-1 mt-1 text-on-surface-variant">
-                            <span class="font-label-sm text-label-sm" id="val-waktu-opname">Menunggu data opname</span>
-                        </div>
+                    <div class="w-full bg-bg-card h-2 rounded-full mt-auto overflow-hidden">
+                        <div id="bar-ratio" class="bg-gradient-to-r from-teal to-accent h-full rounded-full transition-all duration-700" style="width: 0%"></div>
                     </div>
                 </div>
 
-                <div id="card-selisih" class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4">
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-3 fade-up" style="animation-delay:0.3s">
                     <div class="flex justify-between items-start">
-                        <span class="font-label-sm text-label-sm uppercase tracking-wider" id="label-selisih">Akumulasi Selisih Kas</span>
-                        <div class="p-2 bg-surface-variant/50 rounded-lg shrink-0" id="icon-selisih-bg">
-                            <span class="material-symbols-outlined text-[20px]" id="icon-selisih">warning</span>
+                        <span class="text-xs text-text-secondary uppercase tracking-wider font-medium">Saldo Fisik Terakhir</span>
+                        <div class="p-2 bg-accent-soft/10 rounded-lg text-accent-soft shrink-0">
+                            <span class="material-symbols-outlined text-xl">wallet</span>
                         </div>
                     </div>
-                    <div class="mt-2 md:mt-0">
-                        <div class="text-2xl md:text-3xl font-bold truncate" id="val-total-selisih"><span class="skeleton bg-surface-variant text-transparent rounded">Rp 0</span></div>
-                        <div class="flex items-center gap-1 mt-1 text-on-surface-variant" id="desc-selisih">
-                            <span class="font-label-sm text-label-sm">Pemantauan risiko</span>
+                    <div>
+                        <div class="text-2xl md:text-3xl font-bold text-text-primary truncate" id="val-saldo-fisik"><span class="skeleton bg-bg-card text-transparent rounded">Rp 0</span></div>
+                        <div class="flex items-center gap-1 mt-1.5 text-text-secondary">
+                            <span class="text-xs" id="val-waktu-opname">Menunggu data opname</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="card-selisih" class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-3 fade-up" style="animation-delay:0.4s">
+                    <div class="flex justify-between items-start">
+                        <span class="text-xs uppercase tracking-wider font-medium" id="label-selisih">Akumulasi Selisih Kas</span>
+                        <div class="p-2 bg-bg-card rounded-lg shrink-0" id="icon-selisih-bg">
+                            <span class="material-symbols-outlined text-xl" id="icon-selisih">warning</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-2xl md:text-3xl font-bold truncate" id="val-total-selisih"><span class="skeleton bg-bg-card text-transparent rounded">Rp 0</span></div>
+                        <div class="flex items-center gap-1 mt-1.5 text-text-secondary" id="desc-selisih">
+                            <span class="text-xs">Pemantauan risiko</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6">
-                <div class="glass-card rounded-xl p-5 md:p-6 lg:col-span-2 flex flex-col gap-6">
-                    <h3 class="font-headline-md text-headline-md font-semibold text-on-surface">Pemetaan Beban Terbesar</h3>
-                    <div class="flex-1 flex flex-col justify-end gap-4 mt-2 h-[200px] md:h-[240px] relative">
-                        <div class="absolute left-0 top-0 h-full flex flex-col justify-between text-on-surface-variant font-label-sm text-label-sm opacity-50 py-2" id="chart-y-axis">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-5">
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 lg:col-span-2 flex flex-col gap-5">
+                    <h3 class="text-lg font-bold text-text-primary">Pemetaan Beban Terbesar</h3>
+                    <div class="flex-1 flex flex-col justify-end gap-4 h-[200px] md:h-[240px] relative">
+                        <div class="absolute left-0 top-0 h-full flex flex-col justify-between text-text-muted text-[10px] py-2" id="chart-y-axis">
                             <span>Menghitung...</span>
                         </div>
-                        <div class="flex items-end justify-around h-full ml-12 md:ml-16 border-b border-outline-variant/20 pb-2" id="chart-bars">
-                            <div class="skeleton h-full bg-surface-variant rounded-sm w-10 md:w-12"></div>
-                            <div class="skeleton h-4/5 bg-surface-variant rounded-sm w-10 md:w-12"></div>
-                            <div class="skeleton h-1/2 bg-surface-variant rounded-sm w-10 md:w-12"></div>
+                        <div class="flex items-end justify-around h-full ml-12 md:ml-16 border-b border-border-dim pb-2" id="chart-bars">
+                            <div class="skeleton h-full bg-bg-card rounded w-10 md:w-12"></div>
+                            <div class="skeleton h-4/5 bg-bg-card rounded w-10 md:w-12"></div>
+                            <div class="skeleton h-1/2 bg-bg-card rounded w-10 md:w-12"></div>
                         </div>
-                        <div class="flex justify-around ml-12 md:ml-16 text-on-surface-variant font-label-sm text-label-sm text-[10px] text-center mt-2" id="chart-x-axis">
+                        <div class="flex justify-around ml-12 md:ml-16 text-text-muted text-[10px] text-center mt-2" id="chart-x-axis">
                             <span>-</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4">
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-4">
                     <div class="flex justify-between items-center">
-                        <h3 class="font-headline-md text-headline-md font-semibold text-on-surface">Deteksi Selisih Kas</h3>
-                        <span class="bg-surface-variant text-on-surface-variant px-2 py-1 rounded-full font-label-sm text-label-sm text-[10px] border border-outline-variant/30">Anomali</span>
+                        <h3 class="text-lg font-bold text-text-primary">Deteksi Selisih Kas</h3>
+                        <span class="bg-coral/10 text-coral px-2.5 py-1 rounded-full text-[10px] font-semibold border border-coral/20">Anomali</span>
                     </div>
-                    <div class="flex flex-col gap-3 flex-1 overflow-y-auto pr-2" id="list-anomali">
-                        <div class="skeleton h-16 bg-surface-variant rounded-lg w-full"></div>
-                        <div class="skeleton h-16 bg-surface-variant rounded-lg w-full"></div>
+                    <div class="flex flex-col gap-3 flex-1 overflow-y-auto pr-1" id="list-anomali">
+                        <div class="skeleton h-16 bg-bg-card rounded-xl w-full"></div>
+                        <div class="skeleton h-16 bg-bg-card rounded-xl w-full"></div>
                     </div>
                 </div>
             </div>
@@ -313,36 +263,36 @@
 
         <div id="view-transactions" class="hidden">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-                <div class="bg-surface-variant/30 p-5 rounded-xl border border-outline-variant/10">
-                    <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Total Transaksi</p>
-                    <p class="font-display-sm text-display-sm text-on-surface mt-1" id="tx-count">0</p>
+                <div class="glass-card rounded-2xl p-5 border border-border-dim">
+                    <p class="text-xs text-text-secondary uppercase tracking-wider font-medium">Total Transaksi</p>
+                    <p class="text-3xl font-bold text-text-primary mt-2" id="tx-count">0</p>
                 </div>
-                <div class="bg-primary/5 p-5 rounded-xl border border-primary/20">
-                    <p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Total Nominal Pengeluaran</p>
-                    <p class="font-display-sm text-display-sm text-primary mt-1 truncate" id="tx-total">Rp 0</p>
+                <div class="glass-card rounded-2xl p-5 border border-teal/20">
+                    <p class="text-xs text-teal uppercase tracking-wider font-medium">Total Nominal Pengeluaran</p>
+                    <p class="text-3xl font-bold text-teal mt-2 truncate" id="tx-total">Rp 0</p>
                 </div>
             </div>
 
-            <div class="glass-card rounded-xl overflow-hidden flex flex-col">
-                <div class="p-4 md:p-6 border-b border-outline-variant/20 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-surface-variant/30">
-                    <h3 class="font-headline-md text-headline-md font-semibold text-on-surface">Riwayat Pengeluaran</h3>
-                    <div class="bg-surface-container w-full sm:w-auto px-3 py-2 rounded-lg border border-outline-variant/30 flex items-center gap-2 focus-within:border-primary transition-colors">
-                        <span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
-                        <input type="text" placeholder="Cari transaksi..." class="bg-transparent border-none text-sm text-on-surface focus:ring-0 w-full md:w-48 placeholder-on-surface-variant/50 outline-none" id="search-tx" onkeyup="filterTxTable()">
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+                <div class="p-5 border-b border-border-dim flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-bg-card/40">
+                    <h3 class="text-lg font-bold text-text-primary">Riwayat Pengeluaran</h3>
+                    <div class="bg-bg-deep w-full sm:w-auto px-3 py-2 rounded-lg border border-border-dim flex items-center gap-2 focus-within:border-teal transition-colors">
+                        <span class="material-symbols-outlined text-text-secondary text-sm">search</span>
+                        <input type="text" placeholder="Cari transaksi..." class="bg-transparent border-none text-sm text-text-primary focus:ring-0 w-full md:w-48 placeholder-text-muted outline-none" id="search-tx" onkeyup="filterTxTable()">
                     </div>
                 </div>
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse min-w-[600px]">
                         <thead>
-                            <tr class="bg-surface-variant/50 text-on-surface-variant font-label-sm text-label-sm uppercase">
-                                <th class="p-4 border-b border-outline-variant/20 w-32">Tanggal</th>
-                                <th class="p-4 border-b border-outline-variant/20 w-40">Sumber</th>
-                                <th class="p-4 border-b border-outline-variant/20">Keterangan</th>
-                                <th class="p-4 border-b border-outline-variant/20 text-right w-48">Nominal</th>
+                            <tr class="bg-bg-card/60 text-text-secondary text-xs uppercase">
+                                <th class="p-4 border-b border-border-dim w-32">Tanggal</th>
+                                <th class="p-4 border-b border-border-dim w-40">Sumber</th>
+                                <th class="p-4 border-b border-border-dim">Keterangan</th>
+                                <th class="p-4 border-b border-border-dim text-right w-48">Nominal</th>
                             </tr>
                         </thead>
-                        <tbody id="table-transactions" class="text-sm font-body-md text-on-surface">
-                            <tr><td colspan="4" class="p-8 text-center text-on-surface-variant">Memuat data...</td></tr>
+                        <tbody id="table-transactions" class="text-sm text-text-primary">
+                            <tr><td colspan="4" class="p-8 text-center text-text-secondary">Memuat data...</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -351,37 +301,37 @@
 
         <div id="view-opname" class="hidden">
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-                <div class="bg-surface-variant/30 p-5 rounded-xl border border-outline-variant/10">
-                    <p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Jumlah Opname</p>
-                    <p class="font-display-sm text-display-sm text-on-surface mt-1" id="op-count">0</p>
+                <div class="glass-card rounded-2xl p-5 border border-border-dim">
+                    <p class="text-xs text-text-secondary uppercase tracking-wider font-medium">Jumlah Opname</p>
+                    <p class="text-3xl font-bold text-text-primary mt-2" id="op-count">0</p>
                 </div>
-                <div class="bg-error/5 p-5 rounded-xl border border-error/20">
-                    <p class="font-label-sm text-label-sm text-error uppercase tracking-wider">Total Defisit</p>
-                    <p class="font-display-sm text-display-sm text-error mt-1 truncate" id="op-defisit">Rp 0</p>
+                <div class="glass-card rounded-2xl p-5 border border-coral/20">
+                    <p class="text-xs text-coral uppercase tracking-wider font-medium">Total Defisit</p>
+                    <p class="text-3xl font-bold text-coral mt-2 truncate" id="op-defisit">Rp 0</p>
                 </div>
-                <div class="bg-warning/5 p-5 rounded-xl border border-warning/20">
-                    <p class="font-label-sm text-label-sm text-warning uppercase tracking-wider">Total Surplus</p>
-                    <p class="font-display-sm text-display-sm text-warning mt-1 truncate" id="op-surplus">Rp 0</p>
+                <div class="glass-card rounded-2xl p-5 border border-accent-soft/20">
+                    <p class="text-xs text-accent-soft uppercase tracking-wider font-medium">Total Surplus</p>
+                    <p class="text-3xl font-bold text-accent-soft mt-2 truncate" id="op-surplus">Rp 0</p>
                 </div>
             </div>
 
-            <div class="glass-card rounded-xl overflow-hidden flex flex-col">
-                <div class="p-4 md:p-6 border-b border-outline-variant/20 bg-surface-variant/30">
-                    <h3 class="font-headline-md text-headline-md font-semibold text-on-surface">Log Opname Fisik Kas</h3>
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+                <div class="p-5 border-b border-border-dim bg-bg-card/40">
+                    <h3 class="text-lg font-bold text-text-primary">Log Opname Fisik Kas</h3>
                 </div>
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse min-w-[700px]">
                         <thead>
-                            <tr class="bg-surface-variant/50 text-on-surface-variant font-label-sm text-label-sm uppercase">
-                                <th class="p-4 border-b border-outline-variant/20 w-32">Tanggal</th>
-                                <th class="p-4 border-b border-outline-variant/20 text-right">Saldo Buku</th>
-                                <th class="p-4 border-b border-outline-variant/20 text-right">Saldo Fisik</th>
-                                <th class="p-4 border-b border-outline-variant/20 text-right">Selisih</th>
-                                <th class="p-4 border-b border-outline-variant/20">Keterangan</th>
+                            <tr class="bg-bg-card/60 text-text-secondary text-xs uppercase">
+                                <th class="p-4 border-b border-border-dim w-32">Tanggal</th>
+                                <th class="p-4 border-b border-border-dim text-right">Saldo Buku</th>
+                                <th class="p-4 border-b border-border-dim text-right">Saldo Fisik</th>
+                                <th class="p-4 border-b border-border-dim text-right">Selisih</th>
+                                <th class="p-4 border-b border-border-dim">Keterangan</th>
                             </tr>
                         </thead>
-                        <tbody id="table-opname" class="text-sm font-body-md text-on-surface">
-                            <tr><td colspan="5" class="p-8 text-center text-on-surface-variant">Memuat data...</td></tr>
+                        <tbody id="table-opname" class="text-sm text-text-primary">
+                            <tr><td colspan="5" class="p-8 text-center text-text-secondary">Memuat data...</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -389,48 +339,50 @@
         </div>
 
         <div id="view-analytics" class="hidden">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                <div class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4">
-                    <h3 class="font-headline-md text-headline-md font-semibold text-on-surface border-b border-outline-variant/20 pb-4">Distribusi Biaya Operasional</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-4">
+                    <h3 class="text-lg font-bold text-text-primary border-b border-border-dim pb-4">Distribusi Biaya Operasional</h3>
                     
                     <div class="mt-2 mb-4">
-                        <div class="flex justify-between items-end mb-2">
-                            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Rasio Metode Pengeluaran</span>
+                        <span class="text-xs text-text-secondary uppercase font-medium">Rasio Metode Pengeluaran</span>
+                        <div class="w-full bg-bg-card h-3 rounded-full overflow-hidden flex mt-2">
+                            <div id="analytics-bar-bdv" class="bg-gradient-to-r from-teal to-teal-dim h-full transition-all duration-700" style="width: 50%"></div>
+                            <div id="analytics-bar-kas" class="bg-gradient-to-r from-accent to-accent-soft h-full transition-all duration-700" style="width: 50%"></div>
                         </div>
-                        <div class="w-full bg-surface-variant h-3 rounded-full overflow-hidden flex">
-                            <div id="analytics-bar-bdv" class="bg-primary h-full transition-all duration-500" style="width: 50%"></div>
-                            <div id="analytics-bar-kas" class="bg-tertiary h-full transition-all duration-500" style="width: 50%"></div>
-                        </div>
-                        <div class="flex justify-between mt-2 font-label-sm text-label-sm">
-                            <div class="flex items-center gap-1 text-primary"><span class="w-2 h-2 rounded-full bg-primary"></span> Transfer BDV</div>
-                            <div class="flex items-center gap-1 text-tertiary">Kas Tunai <span class="w-2 h-2 rounded-full bg-tertiary"></span></div>
+                        <div class="flex justify-between mt-2 text-xs">
+                            <div class="flex items-center gap-1.5 text-teal">
+                                <span class="w-2.5 h-2.5 rounded-full bg-teal"></span> <span>Transfer BDV</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 text-accent">
+                                <span>Kas Tunai</span> <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
+                            </div>
                         </div>
                     </div>
 
-                    <div id="list-analytics-kategori" class="flex flex-col gap-3 mt-2 overflow-y-auto max-h-[300px] pr-2">
-                        <div class="p-4 text-center text-on-surface-variant">Memuat data...</div>
+                    <div id="list-analytics-kategori" class="flex flex-col gap-3 mt-2 overflow-y-auto max-h-[300px] pr-1">
+                        <div class="p-4 text-center text-text-secondary">Memuat data...</div>
                     </div>
                 </div>
 
-                <div class="glass-card rounded-xl p-5 md:p-6 flex flex-col gap-6 bg-primary-container/5 border-primary/20">
-                    <h3 class="font-headline-md text-headline-md font-semibold text-primary border-b border-primary/20 pb-4">Rekomendasi Tindakan</h3>
+                <div class="glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-6 border-teal/15 bg-teal/[0.03]">
+                    <h3 class="text-lg font-bold text-teal border-b border-teal/20 pb-4">Rekomendasi Tindakan</h3>
                     <div class="flex flex-col gap-6">
                         <div class="flex items-start gap-4">
-                            <div class="p-2 bg-primary/20 rounded-lg text-primary shrink-0">
-                                <span class="material-symbols-outlined mt-0.5">insights</span>
+                            <div class="p-2.5 bg-teal/15 rounded-xl text-teal shrink-0">
+                                <span class="material-symbols-outlined">insights</span>
                             </div>
                             <div>
-                                <p class="font-label-md text-label-md text-on-surface mb-1">Fokus Efisiensi</p>
-                                <p class="font-body-md text-body-md text-on-surface-variant text-sm leading-relaxed" id="analytic-insight-1">Menganalisis area efisiensi...</p>
+                                <p class="text-sm font-semibold text-text-primary mb-1">Fokus Efisiensi</p>
+                                <p class="text-sm text-text-secondary leading-relaxed" id="analytic-insight-1">Menganalisis area efisiensi...</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-4">
-                            <div class="p-2 bg-success/20 rounded-lg text-success shrink-0">
-                                <span class="material-symbols-outlined mt-0.5">verified</span>
+                            <div class="p-2.5 bg-success/15 rounded-xl text-success shrink-0">
+                                <span class="material-symbols-outlined">verified</span>
                             </div>
                             <div>
-                                <p class="font-label-md text-label-md text-on-surface mb-1">Stabilitas Transaksi</p>
-                                <p class="font-body-md text-body-md text-on-surface-variant text-sm leading-relaxed" id="analytic-insight-2">Menilai rasio perputaran uang...</p>
+                                <p class="text-sm font-semibold text-text-primary mb-1">Stabilitas Transaksi</p>
+                                <p class="text-sm text-text-secondary leading-relaxed" id="analytic-insight-2">Menilai rasio perputaran uang...</p>
                             </div>
                         </div>
                     </div>
@@ -453,13 +405,8 @@
     function toggleMenu() {
         const sidebar = document.getElementById('sidebar');
         const backdrop = document.getElementById('mobile-backdrop');
-        if (sidebar.classList.contains('-translate-x-full')) {
-            sidebar.classList.remove('-translate-x-full');
-            backdrop.classList.remove('hidden');
-        } else {
-            sidebar.classList.add('-translate-x-full');
-            backdrop.classList.add('hidden');
-        }
+        sidebar.classList.toggle('-translate-x-full');
+        backdrop.classList.toggle('hidden');
     }
 
     function switchPage(pageId) {
@@ -472,20 +419,10 @@
         };
 
         pages.forEach(p => {
-            const viewEl = document.getElementById(`view-${p}`);
-            const navEl = document.getElementById(`nav-${p}`);
-            
-            if (p === pageId) {
-                viewEl.classList.remove('hidden');
-                viewEl.classList.add('block');
-                navEl.classList.remove('inactive');
-                navEl.classList.add('active');
-            } else {
-                viewEl.classList.remove('block');
-                viewEl.classList.add('hidden');
-                navEl.classList.remove('active');
-                navEl.classList.add('inactive');
-            }
+            document.getElementById(`view-${p}`).classList.toggle('hidden', p !== pageId);
+            const nav = document.getElementById(`nav-${p}`);
+            nav.classList.toggle('active', p === pageId);
+            nav.classList.toggle('inactive', p !== pageId);
         });
 
         document.getElementById('page-title').innerText = titles[pageId].title;
@@ -673,26 +610,26 @@
         elSelisih.innerText = formatRp(totalSelisih);
         
         if (totalSelisih < 0) {
-            cardSelisih.className = "glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4 border-error/30 bg-error/5";
-            lblSelisih.className = "font-label-sm text-label-sm text-error uppercase tracking-wider";
-            elSelisih.className = "text-2xl md:text-3xl font-bold truncate text-error";
-            iconBg.className = "p-2 bg-error/10 rounded-lg text-error shrink-0";
+            cardSelisih.className = "glass-card rounded-2xl p-5 md:p-6 flex flex-col gap-3 border border-coral/30 bg-coral/5 coral-glow";
+            lblSelisih.className = "text-xs text-coral uppercase tracking-wider font-medium";
+            elSelisih.className = "text-2xl md:text-3xl font-bold truncate text-coral";
+            iconBg.className = "p-2 bg-coral/10 rounded-lg text-coral shrink-0";
             iconSel.innerText = "warning";
-            descSel.innerHTML = `<span class="material-symbols-outlined text-[16px] text-error">error</span><span class="font-label-sm text-label-sm text-error/80">Defisit tercatat</span>`;
+            descSel.innerHTML = `<span class="material-symbols-outlined text-[14px] text-coral">error</span><span class="text-xs text-coral/80">Defisit tercatat</span>`;
         } else if (totalSelisih > 0) {
-            cardSelisih.className = "glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4 border-warning/30 bg-warning/5";
-            lblSelisih.className = "font-label-sm text-label-sm text-warning uppercase tracking-wider";
-            elSelisih.className = "text-2xl md:text-3xl font-bold truncate text-warning";
-            iconBg.className = "p-2 bg-warning/10 rounded-lg text-warning shrink-0";
+            cardSelisih.className = "glass-card rounded-2xl p-5 md:p-6 flex flex-col gap-3 border border-accent-soft/30 bg-accent-soft/5";
+            lblSelisih.className = "text-xs text-accent-soft uppercase tracking-wider font-medium";
+            elSelisih.className = "text-2xl md:text-3xl font-bold truncate text-accent-soft";
+            iconBg.className = "p-2 bg-accent-soft/10 rounded-lg text-accent-soft shrink-0";
             iconSel.innerText = "priority_high";
-            descSel.innerHTML = `<span class="material-symbols-outlined text-[16px] text-warning">info</span><span class="font-label-sm text-label-sm text-warning/80">Kelebihan tercatat</span>`;
+            descSel.innerHTML = `<span class="material-symbols-outlined text-[14px] text-accent-soft">info</span><span class="text-xs text-accent-soft/80">Kelebihan tercatat</span>`;
         } else {
-            cardSelisih.className = "glass-card rounded-xl p-5 md:p-6 flex flex-col gap-4";
-            lblSelisih.className = "font-label-sm text-label-sm text-success uppercase tracking-wider";
+            cardSelisih.className = "glass-card card-glow rounded-2xl p-5 md:p-6 flex flex-col gap-3";
+            lblSelisih.className = "text-xs text-success uppercase tracking-wider font-medium";
             elSelisih.className = "text-2xl md:text-3xl font-bold truncate text-success";
             iconBg.className = "p-2 bg-success/10 rounded-lg text-success shrink-0";
             iconSel.innerText = "check_circle";
-            descSel.innerHTML = `<span class="font-label-sm text-label-sm text-on-surface-variant">Data seimbang</span>`;
+            descSel.innerHTML = `<span class="text-xs text-text-secondary">Data seimbang</span>`;
         }
 
         const arrBeban = Object.entries(globalData.kategoriBeban)
@@ -720,31 +657,31 @@
 
         if (totalSelisih < 0) {
             alertBanner.innerHTML = `
-                <div class="bg-error/10 border border-error/30 rounded-xl p-4 flex items-start gap-4 critical-glow backdrop-blur-md">
-                    <span class="material-symbols-outlined text-error mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">warning</span>
+                <div class="bg-coral/10 border border-coral/30 rounded-2xl p-4 flex items-start gap-4 coral-glow">
+                    <span class="material-symbols-outlined text-coral mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">warning</span>
                     <div class="flex-1">
-                        <h3 class="font-label-md text-label-md text-error mb-1">Defisit Kas Fisik ${formatRp(Math.abs(totalSelisih))}</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant text-sm">${insightMessage} Anda harus memeriksa ulang sisa uang fisik. Minta kasir mencocokkan nota pengeluaran hari ini.</p>
+                        <h3 class="text-sm font-semibold text-coral mb-1">Defisit Kas Fisik ${formatRp(Math.abs(totalSelisih))}</h3>
+                        <p class="text-sm text-text-secondary">${insightMessage} Anda harus memeriksa ulang sisa uang fisik. Minta kasir mencocokkan nota pengeluaran hari ini.</p>
                     </div>
                 </div>`;
             alertBanner.className = "block mb-4";
         } else if (totalSelisih > 0) {
             alertBanner.innerHTML = `
-                <div class="bg-warning/10 border border-warning/30 rounded-xl p-4 flex items-start gap-4 warning-glow backdrop-blur-md">
-                    <span class="material-symbols-outlined text-warning mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">info</span>
+                <div class="bg-accent-soft/10 border border-accent-soft/30 rounded-2xl p-4 flex items-start gap-4">
+                    <span class="material-symbols-outlined text-accent-soft mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">info</span>
                     <div class="flex-1">
-                        <h3 class="font-label-md text-label-md text-warning mb-1">Kelebihan Uang Tunai ${formatRp(totalSelisih)}</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant text-sm">${insightMessage} Anda perlu mengevaluasi asal sisa uang tersebut. Pastikan semua pemasukan tercatat di sistem.</p>
+                        <h3 class="text-sm font-semibold text-accent-soft mb-1">Kelebihan Uang Tunai ${formatRp(totalSelisih)}</h3>
+                        <p class="text-sm text-text-secondary">${insightMessage} Anda perlu mengevaluasi asal sisa uang tersebut. Pastikan semua pemasukan tercatat di sistem.</p>
                     </div>
                 </div>`;
             alertBanner.className = "block mb-4";
         } else {
             alertBanner.innerHTML = `
-                <div class="bg-primary-container/10 border border-primary/30 rounded-xl p-4 flex items-start gap-4 primary-glow backdrop-blur-md">
-                    <span class="material-symbols-outlined text-primary mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+                <div class="bg-teal/10 border border-teal/30 rounded-2xl p-4 flex items-start gap-4">
+                    <span class="material-symbols-outlined text-teal mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
                     <div class="flex-1">
-                        <h3 class="font-label-md text-label-md text-primary mb-1">Aman & Terkendali</h3>
-                        <p class="font-body-md text-body-md text-on-surface-variant text-sm">${insightMessage} Saldo kas fisik Anda seimbang dengan pencatatan sistem.</p>
+                        <h3 class="text-sm font-semibold text-teal mb-1">Aman & Terkendali</h3>
+                        <p class="text-sm text-text-secondary">${insightMessage} Saldo kas fisik Anda seimbang dengan pencatatan sistem.</p>
                     </div>
                 </div>`;
             alertBanner.className = "block mb-4";
@@ -759,7 +696,7 @@
 
         if (arrBebanTop.length === 0) {
             yAxisEl.innerHTML = `<span>0</span>`;
-            barsEl.innerHTML = `<div class="w-full text-center text-on-surface-variant font-label-md">Tidak ada data.</div>`;
+            barsEl.innerHTML = `<div class="w-full text-center text-text-secondary text-sm">Tidak ada data.</div>`;
         } else {
             const maxAmount = arrBebanTop[0].amount;
             yAxisEl.innerHTML = `
@@ -773,12 +710,12 @@
                 const cleanName = item.name.substring(4).trim();
                 const shortName = cleanName.length > 8 ? cleanName.substring(0, 8) + '..' : cleanName;
                 const percent = Math.max(5, (item.amount / maxAmount) * 100);
-                const barColor = isBdv ? 'bg-primary/40 hover:bg-primary/60' : 'bg-secondary-container hover:bg-secondary-container/80';
+                const barColor = isBdv ? 'bg-gradient-to-t from-teal/60 to-teal hover:from-teal/80' : 'bg-gradient-to-t from-accent/60 to-accent hover:from-accent/80';
                 
                 barsEl.insertAdjacentHTML('beforeend', `
-                    <div class="w-10 md:w-12 ${barColor} rounded-t-sm relative group cursor-pointer transition-colors" style="height: ${percent}%;">
-                        <div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-surface px-2 py-1 rounded text-xs opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap text-on-surface border border-outline-variant/30 z-10 shadow-lg pointer-events-none">
-                            ${cleanName}<br><span class="font-bold text-primary">${formatRp(item.amount)}</span>
+                    <div class="w-10 md:w-12 ${barColor} rounded-t relative group cursor-pointer transition-all" style="height: ${percent}%;">
+                        <div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-bg-mid px-2 py-1 rounded text-xs opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap text-text-primary border border-border-dim z-10 shadow-xl pointer-events-none">
+                            ${cleanName}<br><span class="font-bold text-teal">${formatRp(item.amount)}</span>
                         </div>
                     </div>
                 `);
@@ -796,24 +733,27 @@
             listAnomaliEl.innerHTML = `
                 <div class="flex flex-col items-center justify-center p-6 text-center">
                     <span class="material-symbols-outlined text-[40px] text-success mb-2">check_circle</span>
-                    <p class="text-sm font-semibold text-on-surface">Data Konsisten</p>
-                    <p class="text-xs text-on-surface-variant mt-1">Anda belum mencatat anomali pada periode ini.</p>
+                    <p class="text-sm font-semibold text-text-primary">Data Konsisten</p>
+                    <p class="text-xs text-text-secondary mt-1">Anda belum mencatat anomali pada periode ini.</p>
                 </div>`;
         } else {
             anomaliList.slice(0, 10).forEach(an => {
                 const isMinus = an.selisih < 0;
                 const dateStr = an.date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' });
+                const iconColor = isMinus ? 'bg-coral/10 text-coral' : 'bg-accent-soft/10 text-accent-soft';
+                const textColor = isMinus ? 'text-coral' : 'text-accent-soft';
+                const iconSymbol = isMinus ? 'priority_high' : 'info';
                 
                 listAnomaliEl.insertAdjacentHTML('beforeend', `
-                    <div class="flex items-center gap-3 p-3 rounded-lg bg-surface-variant/20 hover:bg-surface-variant/40 transition-colors border border-outline-variant/10">
-                        <div class="w-10 h-10 rounded-full ${isMinus ? 'bg-error/10 text-error' : 'bg-warning/10 text-warning'} flex items-center justify-center flex-shrink-0">
-                            <span class="material-symbols-outlined text-[20px]">${isMinus ? 'priority_high' : 'info'}</span>
+                    <div class="flex items-center gap-3 p-3 rounded-xl bg-bg-card/50 hover:bg-bg-card transition-colors border border-border-dim">
+                        <div class="w-9 h-9 rounded-full ${iconColor} flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-lg">${iconSymbol}</span>
                         </div>
                         <div class="flex-1 min-w-0">
-                            <div class="font-label-md text-label-md text-on-surface truncate">${an.desc || 'Tanpa keterangan'}</div>
-                            <div class="font-label-sm text-label-sm text-on-surface-variant">${dateStr} • Fisik: ${formatSingkat(an.saldoFisik)}</div>
+                            <div class="text-sm font-semibold text-text-primary truncate">${an.desc || 'Tanpa keterangan'}</div>
+                            <div class="text-[10px] text-text-secondary">${dateStr} • Fisik: ${formatSingkat(an.saldoFisik)}</div>
                         </div>
-                        <div class="font-label-md text-label-md ${isMinus ? 'text-error' : 'text-warning'} whitespace-nowrap">${formatRp(an.selisih)}</div>
+                        <div class="text-sm font-bold ${textColor} whitespace-nowrap">${formatRp(an.selisih)}</div>
                     </div>
                 `);
             });
@@ -825,19 +765,19 @@
         tbody.innerHTML = '';
         
         if (globalData.transactions.length === 0) {
-            tbody.innerHTML = `<tr><td colspan="4" class="p-8 text-center text-on-surface-variant">Anda belum mencatat transaksi di periode ini.</td></tr>`;
+            tbody.innerHTML = `<tr><td colspan="4" class="p-8 text-center text-text-secondary">Anda belum mencatat transaksi di periode ini.</td></tr>`;
             return;
         }
 
         globalData.transactions.forEach(tx => {
             const dateStr = tx.date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
             const isBdv = tx.source === 'Transfer BDV';
-            const badgeColor = isBdv ? 'bg-primary/20 text-primary' : 'bg-tertiary-container/30 text-tertiary';
+            const badgeColor = isBdv ? 'bg-teal/15 text-teal' : 'bg-accent/15 text-accent';
             
             tbody.insertAdjacentHTML('beforeend', `
-                <tr class="hover:bg-surface-variant/30 transition-colors border-b border-outline-variant/10 last:border-0 tx-row" data-search="${tx.desc.toLowerCase()} ${tx.source.toLowerCase()}">
+                <tr class="hover:bg-bg-card/40 transition-colors border-b border-border-dim last:border-0 tx-row" data-search="${tx.desc.toLowerCase()} ${tx.source.toLowerCase()}">
                     <td class="p-4 whitespace-nowrap">${dateStr}</td>
-                    <td class="p-4"><span class="${badgeColor} px-2 py-1 rounded text-xs font-semibold whitespace-nowrap">${tx.source}</span></td>
+                    <td class="p-4"><span class="${badgeColor} px-2 py-1 rounded-md text-xs font-semibold whitespace-nowrap">${tx.source}</span></td>
                     <td class="p-4 w-full min-w-[200px]">${tx.desc}</td>
                     <td class="p-4 text-right font-semibold whitespace-nowrap">${formatRp(tx.amount)}</td>
                 </tr>
@@ -850,21 +790,21 @@
         tbody.innerHTML = '';
         
         if (globalData.opnames.length === 0) {
-            tbody.innerHTML = `<tr><td colspan="5" class="p-8 text-center text-on-surface-variant">Anda belum merekam data opname kas.</td></tr>`;
+            tbody.innerHTML = `<tr><td colspan="5" class="p-8 text-center text-text-secondary">Anda belum merekam data opname kas.</td></tr>`;
             return;
         }
 
         globalData.opnames.forEach(op => {
             const dateStr = op.date.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
-            const selisihClass = op.selisih < 0 ? 'text-error' : (op.selisih > 0 ? 'text-warning' : 'text-success');
+            const selisihClass = op.selisih < 0 ? 'text-coral' : (op.selisih > 0 ? 'text-accent-soft' : 'text-success');
             
             tbody.insertAdjacentHTML('beforeend', `
-                <tr class="hover:bg-surface-variant/30 transition-colors border-b border-outline-variant/10 last:border-0">
+                <tr class="hover:bg-bg-card/40 transition-colors border-b border-border-dim last:border-0">
                     <td class="p-4 whitespace-nowrap">${dateStr}</td>
                     <td class="p-4 text-right whitespace-nowrap">${formatRp(op.saldoBuku)}</td>
                     <td class="p-4 text-right font-semibold whitespace-nowrap">${formatRp(op.saldoFisik)}</td>
                     <td class="p-4 text-right font-bold ${selisihClass} whitespace-nowrap">${formatRp(op.selisih)}</td>
-                    <td class="p-4 text-sm text-on-surface-variant min-w-[150px]">${op.desc || '-'}</td>
+                    <td class="p-4 text-sm text-text-secondary min-w-[150px]">${op.desc || '-'}</td>
                 </tr>
             `);
         });
@@ -878,7 +818,7 @@
         listEl.innerHTML = '';
 
         if (arrBeban.length === 0) {
-            listEl.innerHTML = `<div class="p-4 text-center text-on-surface-variant">Anda tidak mencatat pengeluaran.</div>`;
+            listEl.innerHTML = `<div class="p-4 text-center text-text-secondary">Anda tidak mencatat pengeluaran.</div>`;
             return;
         }
 
@@ -888,14 +828,14 @@
             const percent = ((item.amount / total) * 100).toFixed(1);
             
             listEl.insertAdjacentHTML('beforeend', `
-                <div class="flex items-center justify-between p-3 rounded-lg bg-surface-variant/20 hover:bg-surface-variant/40 transition-colors border border-outline-variant/10">
+                <div class="flex items-center justify-between p-3 rounded-xl bg-bg-card/50 hover:bg-bg-card transition-colors border border-border-dim">
                     <div class="flex items-center gap-3 overflow-hidden">
-                        <div class="w-2 h-2 rounded-full ${isBdv ? 'bg-primary' : 'bg-tertiary'} shrink-0"></div>
+                        <div class="w-2.5 h-2.5 rounded-full ${isBdv ? 'bg-teal' : 'bg-accent'} shrink-0"></div>
                         <span class="text-sm font-semibold truncate" title="${cleanName}">${cleanName}</span>
                     </div>
                     <div class="text-right shrink-0 ml-4">
-                        <p class="font-label-md text-label-md">${formatRp(item.amount)}</p>
-                        <p class="text-[10px] text-on-surface-variant">${percent}% porsi anggaran</p>
+                        <p class="text-sm font-bold">${formatRp(item.amount)}</p>
+                        <p class="text-[10px] text-text-secondary">${percent}% porsi anggaran</p>
                     </div>
                 </div>
             `);
